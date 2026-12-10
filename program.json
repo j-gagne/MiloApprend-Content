@@ -6862,6 +6862,7 @@
                 },
                 {
                   "literal": "s",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7201,6 +7202,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7315,6 +7317,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7385,6 +7388,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7425,6 +7429,7 @@
                 },
                 {
                   "literal": "c",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7458,6 +7463,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7524,6 +7530,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7638,6 +7645,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7705,6 +7713,7 @@
                 },
                 {
                   "literal": "s",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
@@ -7800,6 +7809,7 @@
                 },
                 {
                   "literal": "t",
+                  "note": "Lettre muette visible ; jamais proposée comme réponse isol?e.",
                   "silent": true
                 }
               ]
