@@ -27,7 +27,7 @@ jobs:
               target_url: `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}` });
       - name: Download trusted application validator archive
         run: |
-          curl --fail --location --retry 3 https://api.github.com/repos/j-gagne/MiloApprend/tarball/7fbaf5214439966298b65f10ad9f916421860f07 --output validator.tar.gz
+          curl --fail --location --retry 3 https://api.github.com/repos/j-gagne/MiloApprend/tarball/37d336e54fd5a5c8ad48f06c20c9b4c75d5bfdf6 --output validator.tar.gz
           mkdir validator
           tar -xzf validator.tar.gz --strip-components=1 -C validator
       - name: Read proposed JSON only (no PR checkout or scripts)

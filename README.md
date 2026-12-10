@@ -8,7 +8,7 @@ Create a branch and pull request. Direct pushes to main are prohibited, includin
 
 The workflow runs the **application's actual validator**, pinned to an immutable commit. It runs from the trusted base branch and never executes scripts from a content PR. No separate validation implementation is maintained here. Update the application commit pin in a reviewed workflow change when validation rules change.
 
-Authoring specification to provide to ChatGPT: [school-program-authoring.md](https://github.com/j-gagne/MiloApprend/blob/7fbaf5214439966298b65f10ad9f916421860f07/docs/school-program-authoring.md).
+Authoring specification to provide to ChatGPT: [school-program-authoring.md](https://github.com/j-gagne/MiloApprend/blob/37d336e54fd5a5c8ad48f06c20c9b4c75d5bfdf6/docs/school-program-authoring.md).
 
 Local validation with a sibling application checkout (Node 22+):
 
