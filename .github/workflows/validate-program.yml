@@ -25,27 +25,26 @@ jobs:
               sha: context.payload.pull_request.head.sha, state: 'pending',
               context: 'school-program-validation', description: 'Validating with the application rules',
               target_url: `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}` });
-      - name: Check out trusted application validator
-        uses: actions/checkout@v4
+      - name: Download trusted application validator archive
+        run: |
+          curl --fail --location --retry 3 https://api.github.com/repos/j-gagne/MiloApprend/tarball/7fbaf5214439966298b65f10ad9f916421860f07 --output validator.tar.gz
+          mkdir validator
+          tar -xzf validator.tar.gz --strip-components=1 -C validator
+      - name: Read proposed JSON only (no PR checkout or scripts)
+        uses: actions/github-script@v7
         with:
-          repository: j-gagne/MiloApprend
-          ref: 7fbaf5214439966298b65f10ad9f916421860f07
-          path: validator
-          persist-credentials: false
-      - name: Read proposed content (never execute code from this checkout)
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          ref: ${{ github.event.pull_request.head.sha }}
-          path: proposed
-          persist-credentials: false
-          sparse-checkout: program.json
-          sparse-checkout-cone-mode: false
+          script: |
+            const head = context.payload.pull_request.head;
+            const { data } = await github.rest.repos.getContent({
+              owner: head.repo.owner.login, repo: head.repo.name,
+              ref: head.sha, path: 'program.json' });
+            if (data.type !== 'file' || data.encoding !== 'base64') throw new Error('Expected a JSON file');
+            require('node:fs').writeFileSync('proposed-program.json', Buffer.from(data.content, 'base64'));
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Validate the complete JSON with application validators
-        run: node --experimental-strip-types validator/scripts/validate-school-program.mjs proposed/program.json
+        run: node --experimental-strip-types validator/scripts/validate-school-program.mjs proposed-program.json
       - name: Publish required status on the exact proposed revision
         if: always()
         uses: actions/github-script@v7
