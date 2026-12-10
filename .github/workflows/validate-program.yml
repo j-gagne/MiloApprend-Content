@@ -1,0 +1,60 @@
+name: Validate school program before publication
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  statuses: write
+
+concurrency:
+  group: school-program-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mark proposed revision pending
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.repos.createCommitStatus({ ...context.repo,
+              sha: context.payload.pull_request.head.sha, state: 'pending',
+              context: 'school-program-validation', description: 'Validating with the application rules',
+              target_url: `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}` });
+      - name: Check out trusted application validator
+        uses: actions/checkout@v4
+        with:
+          repository: j-gagne/MiloApprend
+          ref: 7fbaf5214439966298b65f10ad9f916421860f07
+          path: validator
+          persist-credentials: false
+      - name: Read proposed content (never execute code from this checkout)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: proposed
+          persist-credentials: false
+          sparse-checkout: program.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate the complete JSON with application validators
+        run: node --experimental-strip-types validator/scripts/validate-school-program.mjs proposed/program.json
+      - name: Publish required status on the exact proposed revision
+        if: always()
+        uses: actions/github-script@v7
+        env:
+          VALIDATION_RESULT: ${{ job.status }}
+        with:
+          script: |
+            await github.rest.repos.createCommitStatus({ ...context.repo,
+              sha: context.payload.pull_request.head.sha,
+              state: process.env.VALIDATION_RESULT === 'success' ? 'success' : 'failure',
+              context: 'school-program-validation', description: 'Full program validation (warnings remain in logs)',
+              target_url: `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}` });
