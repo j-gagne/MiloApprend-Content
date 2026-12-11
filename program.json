@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "programId": "milo-school-program",
   "defaults": {
-    "activeWeek": 14,
+    "activeWeek": 15,
     "exerciseScope": {
       "mode": "all",
       "selectedWeeks": []
@@ -7877,6 +7877,874 @@
         "tool-word-des",
         "tool-word-mes"
       ]
+    },
+    {
+      "number": 15,
+      "label": "Semaine 15",
+      "letters": [
+        "g",
+        "w"
+      ],
+      "graphemes": [
+        {
+          "id": "grapheme-oi",
+          "display": "oi",
+          "audioText": "oua"
+        }
+      ],
+      "syllables": [
+        {
+          "id": "syllable-ga",
+          "display": "ga",
+          "audioText": "gars"
+        },
+        "foi",
+        {
+          "id": "syllable-go",
+          "display": "go",
+          "audioText": "gaut"
+        },
+        {
+          "id": "syllable-wi",
+          "display": "wi",
+          "audioText": "oui"
+        },
+        {
+          "id": "syllable-gu",
+          "display": "gu",
+          "audioText": "gu"
+        },
+        "broi",
+        "gro",
+        {
+          "id": "syllable-wou",
+          "display": "wou",
+          "audioText": "wou"
+        },
+        {
+          "id": "syllable-gi",
+          "display": "gi",
+          "audioText": "ji"
+        },
+        "voi",
+        {
+          "id": "syllable-ge",
+          "display": "ge",
+          "audioText": "jeu"
+        },
+        {
+          "id": "syllable-wan",
+          "display": "wan",
+          "audioText": "ouan"
+        },
+        {
+          "id": "syllable-oif",
+          "display": "oif",
+          "audioText": "ouaf"
+        },
+        {
+          "id": "syllable-ang",
+          "display": "ang",
+          "audioText": "angue"
+        },
+        {
+          "id": "syllable-oiv",
+          "display": "oiv",
+          "audioText": "ouave"
+        },
+        {
+          "id": "syllable-ent",
+          "display": "ent",
+          "audioText": "ante"
+        }
+      ],
+      "words": [
+        {
+          "id": "w15-word-01",
+          "display": "gros",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "syllable-gro"
+                },
+                {
+                  "unitId": "letter-s",
+                  "silent": true
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "📏",
+            "label": "gros"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-ge"
+              ],
+              "answerPosition": 1,
+              "order": 2161
+            }
+          ]
+        },
+        {
+          "id": "w15-word-02",
+          "display": "girafe",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "syllable-gi"
+                },
+                {
+                  "unitId": "syllable-ra"
+                },
+                {
+                  "unitId": "syllable-fe"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🦒",
+            "label": "girafe"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-ge"
+              ],
+              "answerPosition": 2,
+              "order": 2162
+            },
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-re",
+                "syllable-ri"
+              ],
+              "answerPosition": 0,
+              "order": 2163
+            },
+            {
+              "id": "segment-2",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 2,
+              "distractorUnitIds": [
+                "syllable-fa",
+                "syllable-fi"
+              ],
+              "answerPosition": 1,
+              "order": 2164
+            }
+          ]
+        },
+        {
+          "id": "w15-word-03",
+          "display": "ange",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "grapheme-an"
+                },
+                {
+                  "unitId": "syllable-ge"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "👼",
+            "label": "ange"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "grapheme-au",
+                "grapheme-ch"
+              ],
+              "answerPosition": 2,
+              "order": 2165
+            },
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-gi"
+              ],
+              "answerPosition": 0,
+              "order": 2166
+            }
+          ]
+        },
+        {
+          "id": "w15-word-04",
+          "display": "gâteau",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "gâ",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "literal": "teau",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🍰",
+            "label": "gâteau"
+          },
+          "completeWord": []
+        },
+        {
+          "id": "w15-word-05",
+          "display": "légume",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "lé",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "syllable-gu"
+                },
+                {
+                  "unitId": "syllable-me"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🥕",
+            "label": "légume"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-ge"
+              ],
+              "answerPosition": 1,
+              "order": 2167
+            },
+            {
+              "id": "segment-2",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 2,
+              "distractorUnitIds": [
+                "syllable-ma",
+                "syllable-mi"
+              ],
+              "answerPosition": 2,
+              "order": 2168
+            }
+          ]
+        },
+        {
+          "id": "w15-word-06",
+          "display": "orange",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "letter-o"
+                },
+                {
+                  "unitId": "syllable-ran"
+                },
+                {
+                  "unitId": "syllable-ge"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🍊",
+            "label": "orange"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-ron",
+                "syllable-rou"
+              ],
+              "answerPosition": 0,
+              "order": 2169
+            },
+            {
+              "id": "segment-2",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 2,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-gi"
+              ],
+              "answerPosition": 1,
+              "order": 2170
+            }
+          ]
+        },
+        {
+          "id": "w15-word-07",
+          "display": "voir",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "syllable-voi"
+                },
+                {
+                  "unitId": "letter-r"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "👁️",
+            "label": "voir"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "syllable-veu",
+                "syllable-von"
+              ],
+              "answerPosition": 2,
+              "order": 2171
+            }
+          ]
+        },
+        {
+          "id": "w15-word-08",
+          "display": "kiwi",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "syllable-ki"
+                },
+                {
+                  "unitId": "syllable-wi"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🥝",
+            "label": "kiwi"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "syllable-kou",
+                "syllable-ab"
+              ],
+              "answerPosition": 0,
+              "order": 2172
+            },
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-wan",
+                "syllable-wou"
+              ],
+              "answerPosition": 1,
+              "order": 2173
+            }
+          ]
+        },
+        {
+          "id": "w15-word-09",
+          "display": "oiseau",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "grapheme-oi"
+                },
+                {
+                  "literal": "seau",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🐦",
+            "label": "oiseau"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "grapheme-on",
+                "grapheme-ou"
+              ],
+              "answerPosition": 2,
+              "order": 2174
+            }
+          ]
+        },
+        {
+          "id": "w15-word-10",
+          "display": "boire",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "boi",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "letter-r"
+                },
+                {
+                  "unitId": "letter-e",
+                  "silent": true
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🥤",
+            "label": "boire"
+          },
+          "completeWord": []
+        },
+        {
+          "id": "w15-word-11",
+          "display": "mange",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "man",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "syllable-ge"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🍽️",
+            "label": "mange"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-ga",
+                "syllable-gi"
+              ],
+              "answerPosition": 0,
+              "order": 2175
+            }
+          ]
+        },
+        {
+          "id": "w15-word-12",
+          "display": "wagon",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "wa",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "literal": "gon",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🚃",
+            "label": "wagon"
+          },
+          "completeWord": []
+        },
+        {
+          "id": "w15-word-13",
+          "display": "wapiti",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "wa",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "syllable-pi"
+                },
+                {
+                  "unitId": "syllable-ti"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🦌",
+            "label": "wapiti"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-pa",
+                "syllable-pu"
+              ],
+              "answerPosition": 1,
+              "order": 2176
+            },
+            {
+              "id": "segment-2",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 2,
+              "distractorUnitIds": [
+                "syllable-ta",
+                "syllable-te"
+              ],
+              "answerPosition": 2,
+              "order": 2177
+            }
+          ]
+        },
+        {
+          "id": "w15-word-14",
+          "display": "voix",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "unitId": "syllable-voi"
+                },
+                {
+                  "literal": "x",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée.",
+                  "silent": true
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🗣️",
+            "label": "voix"
+          },
+          "completeWord": [
+            {
+              "id": "segment-0",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 0,
+              "distractorUnitIds": [
+                "syllable-veu",
+                "syllable-von"
+              ],
+              "answerPosition": 0,
+              "order": 2178
+            }
+          ]
+        },
+        {
+          "id": "w15-word-15",
+          "display": "choix",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "choi",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "literal": "x",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée.",
+                  "silent": true
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🤔",
+            "label": "choix"
+          },
+          "completeWord": []
+        },
+        {
+          "id": "w15-word-16",
+          "display": "gauche",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "gau",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "syllable-che"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "⬅️",
+            "label": "gauche"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-cha",
+                "syllable-chi"
+              ],
+              "answerPosition": 1,
+              "order": 2179
+            }
+          ]
+        },
+        {
+          "id": "w15-word-17",
+          "display": "droite",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "droi",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "syllable-te"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "➡️",
+            "label": "droite"
+          },
+          "completeWord": [
+            {
+              "id": "segment-1",
+              "segmentationId": "initial",
+              "missingSegmentIndex": 1,
+              "distractorUnitIds": [
+                "syllable-ta",
+                "syllable-ti"
+              ],
+              "answerPosition": 2,
+              "order": 2180
+            }
+          ]
+        },
+        {
+          "id": "w15-word-18",
+          "display": "poil",
+          "tags": [
+            "practice"
+          ],
+          "readingMode": "whole",
+          "segmentations": [
+            {
+              "id": "initial",
+              "segments": [
+                {
+                  "literal": "poi",
+                  "note": "Graphie visible dans le document scolaire ; non proposée comme réponse isolée."
+                },
+                {
+                  "unitId": "letter-l"
+                }
+              ]
+            }
+          ],
+          "imageAsset": {
+            "emoji": "🐈",
+            "label": "poil"
+          },
+          "completeWord": []
+        }
+      ],
+      "toolWords": [
+        "ses",
+        "ces",
+        "s’est",
+        "c’est"
+      ],
+      "sentences": [
+        {
+          "id": "sentence-w15-001",
+          "display": "Je mange un gros gâteau."
+        },
+        {
+          "id": "sentence-w15-002",
+          "display": "Le wapiti mange du gazon."
+        },
+        {
+          "id": "sentence-w15-003",
+          "display": "J’adore voir ces oiseaux."
+        },
+        {
+          "id": "sentence-w15-004",
+          "display": "Le kiwi est un fruit poilu."
+        },
+        {
+          "id": "sentence-w15-005",
+          "display": "La girafe a un grand cou."
+        },
+        {
+          "id": "sentence-w15-006",
+          "display": "William boit du jus d’orange."
+        },
+        {
+          "id": "sentence-w15-007",
+          "display": "Mange tes légumes."
+        },
+        {
+          "id": "sentence-w15-008",
+          "display": "C’est la loi !"
+        }
+      ],
+      "reviewedUnitIds": [
+        "letter-q",
+        "letter-k",
+        "tool-word-avec",
+        "tool-word-j’ai",
+        "tool-word-dans",
+        "tool-word-les",
+        "tool-word-des",
+        "tool-word-mes"
+      ]
     }
   ],
   "readingExercises": [
@@ -10548,6 +11416,279 @@
           "unitId": "sentence-w14-009"
         }
       ]
+    },
+    {
+      "id": "reading-w15-syllables-1",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "syllable-ga"
+        },
+        {
+          "unitId": "syllable-foi"
+        },
+        {
+          "unitId": "syllable-go"
+        },
+        {
+          "unitId": "syllable-wi"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-syllables-2",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "syllable-gu"
+        },
+        {
+          "unitId": "syllable-broi"
+        },
+        {
+          "unitId": "syllable-gro"
+        },
+        {
+          "unitId": "syllable-wou"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-syllables-3",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "syllable-gi"
+        },
+        {
+          "unitId": "syllable-voi"
+        },
+        {
+          "unitId": "syllable-ge"
+        },
+        {
+          "unitId": "syllable-wan"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-syllables-4",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "syllable-oif"
+        },
+        {
+          "unitId": "syllable-ang"
+        },
+        {
+          "unitId": "syllable-oiv"
+        },
+        {
+          "unitId": "syllable-ent"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-letters",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "letter-g"
+        },
+        {
+          "unitId": "letter-w"
+        },
+        {
+          "unitId": "letter-q"
+        },
+        {
+          "unitId": "letter-k"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-sounds",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "letter-g"
+        },
+        {
+          "unitId": "letter-w"
+        },
+        {
+          "unitId": "grapheme-oi"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-tool-words-1",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "tool-word-avec"
+        },
+        {
+          "unitId": "tool-word-j’ai"
+        },
+        {
+          "unitId": "tool-word-dans"
+        },
+        {
+          "unitId": "tool-word-les"
+        },
+        {
+          "unitId": "tool-word-des"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-tool-words-2",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "tool-word-mes"
+        },
+        {
+          "unitId": "tool-word-ses"
+        },
+        {
+          "unitId": "tool-word-ces"
+        },
+        {
+          "unitId": "tool-word-s’est"
+        },
+        {
+          "unitId": "tool-word-c’est"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-1",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-01"
+        },
+        {
+          "unitId": "w15-word-02"
+        },
+        {
+          "unitId": "w15-word-03"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-2",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-04"
+        },
+        {
+          "unitId": "w15-word-05"
+        },
+        {
+          "unitId": "w15-word-06"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-3",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-07"
+        },
+        {
+          "unitId": "w15-word-08"
+        },
+        {
+          "unitId": "w15-word-09"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-4",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-10"
+        },
+        {
+          "unitId": "w15-word-11"
+        },
+        {
+          "unitId": "w15-word-12"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-5",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-13"
+        },
+        {
+          "unitId": "w15-word-14"
+        },
+        {
+          "unitId": "w15-word-15"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-words-6",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "w15-word-16"
+        },
+        {
+          "unitId": "w15-word-17"
+        },
+        {
+          "unitId": "w15-word-18"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-sentences-1",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "sentence-w15-001"
+        },
+        {
+          "unitId": "sentence-w15-002"
+        },
+        {
+          "unitId": "sentence-w15-003"
+        },
+        {
+          "unitId": "sentence-w15-004"
+        }
+      ]
+    },
+    {
+      "id": "reading-w15-sentences-2",
+      "enabled": true,
+      "displayedUnits": [
+        {
+          "unitId": "sentence-w15-005"
+        },
+        {
+          "unitId": "sentence-w15-006"
+        },
+        {
+          "unitId": "sentence-w15-007"
+        },
+        {
+          "unitId": "sentence-w15-008"
+        }
+      ]
     }
   ],
   "mathExercises": [
@@ -11342,5 +12483,6 @@
         13
       ]
     }
-  ]
+  ],
+  "contentRevision": "2026-12-11.1"
 }
